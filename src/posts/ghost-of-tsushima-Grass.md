@@ -1,5 +1,5 @@
 ---
-title: How does Ghost of Tsusima render grass?
+title: How does Ghost of Tsushima render grass?
 date: 2026-12-19
 type: Blog
 featured: true

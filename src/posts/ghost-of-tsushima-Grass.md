@@ -13,7 +13,7 @@ Have you ever played a game and went "WOW! How did they do that?" That's exactly
 
 ![Jin-Grass.png](/assets/got/Jin-Grass.png)
 
-Note: This is a rough implementation of the grass system employed by Sucker Punch Studios. The implementation of this grass would not be as optimized as Sucker Punch's productionized system implemented in Ghost of Tsushima. The implementation is done in Unity.
+> **Note**: This is a rough implementation of the grass system employed by Sucker Punch Studios. The implementation of this grass would not be as optimized as Sucker Punch's productionized system implemented in Ghost of Tsushima. The implementation is done in Unity.
 
 ![scene3.png](/assets/got/scene3.png)
 
